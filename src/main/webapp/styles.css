@@ -1,0 +1,262 @@
+body {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #222;
+    font-family: sans-serif;
+}
+
+section, body, header, nav, ul, footer{
+    box-sizing: border-box;
+}
+
+.main-wrapper, header, footer{
+    width: 100%;
+}
+
+h1, h2, h3, h4 {
+    text-wrap: balance;
+}
+
+.page_title{
+    color: #222;
+    font-size: 24px;
+    font-weight: 600;
+    padding-top: 10px;
+    padding-bottom: 8px;
+}
+
+main{
+    min-width: 300px;
+    flex-grow: 3;
+}
+
+
+.navigation {
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+
+.navigation_list {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navigation_item {
+    margin: 10px;
+    background-color: #222;
+    border-radius: 8px;
+    box-shadow: 0 0 12px #0004;
+
+
+}
+
+
+
+.navigation_item .navigation_link {
+    display: block;
+    color: #eee;
+    text-decoration: none;
+    padding: 16px 16px;
+    font-weight: 400;
+    text-align: center;
+
+
+
+}
+
+.navigation_item:hover, .navigation_link:hover {
+    background-color: rgb(0, 242, 254);
+    color: #111;
+    border-radius: 8px;
+    border: none;
+
+}
+
+
+ul {
+    font-weight: 400;
+}
+
+.btn-primario{
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    padding: 12px 12px;
+    background-color: rgb(134, 249, 255);
+    color: #222;
+    border: 1px solid rgb(134, 249, 255);
+    border-radius: 8px;
+    font-weight: 600;
+    line-height: 1;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn-primario:hover {
+    background-color:  rgb(0, 242, 254);
+    text-decoration: none;
+    border: 1px solid rgb(0, 242, 254);
+}
+
+.btn-secondario{
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    padding: 12px 12px;
+    background-color: transparent;
+    color: #222;
+    border: 1px solid #222;
+    border-radius: 8px;
+    font-weight: 600;
+    line-height: 1;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn-secondario:hover {
+    background-color:  rgb(186, 231, 130);
+    border: 1px solid rgb(186, 231, 130);
+    text-decoration: none;
+}
+
+.btn-edit{
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    padding: 10px 10px;
+    background-color: rgb(186, 231, 130);
+    color: #222;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    line-height: 1;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn-edit:hover {
+    background-color: rgb(141, 212, 54);
+    text-decoration: none;
+}
+
+.btn-delete{
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    padding: 10px 10px;
+    background-color: rgb(255, 199, 212);
+    color: #222;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    line-height: 1;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn-delete:hover {
+    background-color: rgb(255, 156, 179);
+    text-decoration: none;
+}
+
+
+.form-card {
+    max-width: 720px;   /* el ancho máximo que quieras */
+    margin: 1.5rem auto;/* centra horizontalmente */
+}
+
+
+
+/*Home*/
+#hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url("img/pexels-pixabay-159711.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+.body-form {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.87), rgb(0, 0, 0)),
+        url("img/pexels-pixabay-159711.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+}
+
+
+#hero h1 {
+    color: rgb(255, 255, 255);
+    font-size: 48px;
+    text-shadow: 20px 20px 36px #1b1b1b;
+    text-align: center;
+}
+
+.card-p {
+    background: rgb(238, 254, 255);
+    padding: 16px;
+    max-width: 600px;
+    min-height: 20vh;
+    margin: auto;
+    margin-top: 40px;
+    margin-bottom: 16px;
+    box-shadow: 0 0 55px #0009;
+    border-radius: 16px;
+}
+
+.card-p h3{
+    font-size: 16px;
+    text-align: center;
+    font-weight: 400;
+}
+
+.card_title {
+    text-align: center;
+    color: #222;
+    font-size: 18px;
+    padding-top: 10px;
+    padding-bottom: 8px;
+}
+
+
+footer{
+    margin-top: auto;
+    background-color: #333;
+    color: #fff;
+    padding: 30px;
+    text-align: center;
+}
+
+/*Img per tabella cover libro*/
+.thumb{
+    max-width:80px;
+    max-height:120px;
+    object-fit:cover;
+    border-radius:6px;
+}
+
+/*Table responsive*/
+
+
+
+
+
+/* MEDIA QUERIES MOBILE-FIRST */
+
+@media screen and (min-width: 480px) {
+    .main-wrapper{
+        flex-direction: row;
+    }
+}
